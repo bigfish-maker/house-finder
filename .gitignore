@@ -1,0 +1,6 @@
+.env
+results.json
+*.json
+__pycache__/
+*.pyc
+.playwright/
